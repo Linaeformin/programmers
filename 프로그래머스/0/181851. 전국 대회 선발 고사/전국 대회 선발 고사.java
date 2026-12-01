@@ -31,3 +31,27 @@ class Solution {
         return 10000 * selected[0] + 100 * selected[1] + selected[2];
     }
 }
+
+// class Solution {
+//     public int solution(int[] rank, boolean[] attendance) {
+//         int answer = 0;
+//         int previousRank = 0;
+
+//         for (int count = 0; count < 3; count++) {
+//             int bestRank = rank.length + 1;
+//             int bestStudent = 0;
+
+//             for (int i = 0; i < rank.length; i++) {
+//                 if (attendance[i] && rank[i] > previousRank && rank[i] < bestRank) {
+//                     bestRank = rank[i];
+//                     bestStudent = i;
+//                 }
+//             }
+
+//             answer = answer * 100 + bestStudent;
+//             previousRank = bestRank;
+//         }
+
+//         return answer;
+//     }
+// }
