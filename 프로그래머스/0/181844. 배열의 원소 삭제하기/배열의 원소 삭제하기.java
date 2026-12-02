@@ -8,14 +8,8 @@ class Solution {
             list.add(num);
         }
         
-        int count = 0;
-        for (int a : arr){
-            for (int d : delete_list){
-                if (a == d) {
-                    list.remove(list.indexOf(a));
-                    break;
-                }
-            }
+        for (int d : delete_list){
+            list.remove(Integer.valueOf(d));
         }
 
         return list.stream().mapToInt(num -> num).toArray();
