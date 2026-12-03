@@ -5,5 +5,7 @@ class Solution {
             if (date1[i] > date2[i]) return 0;
         }
         return 0;
+        
+        // return Arrays.compare(date1, date2) < 0 ? 1 : 0;
     }
 }
