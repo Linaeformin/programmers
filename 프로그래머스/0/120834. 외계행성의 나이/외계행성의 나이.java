@@ -1,17 +1,12 @@
 class Solution {
     public String solution(int age) {
+        StringBuilder answer = new StringBuilder();
         
-        int n = 1000;
-        StringBuilder sb = new StringBuilder();
-        
-        while (n >= 1) {
-            sb.append((char) (age / n + 97));
-            age %= n;
-            n /= 10;
+        while (age > 0) {
+            answer.append((char) (age % 10 + 97));
+            age /= 10;
         }
         
-        String answer = sb.toString();
-        answer = answer.replaceFirst("^a+", "");
-        return answer;
+        return answer.reverse().toString();
     }
 }
