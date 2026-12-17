@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 class Solution {
     public String solution(String letter) {
         
@@ -20,3 +18,28 @@ class Solution {
         return answer.toString();
     }
 }
+
+// class Solution {
+//     public String solution(String letter) {
+//         StringBuilder answer = new StringBuilder();
+
+//         String[] morse = {
+//             ".-", "-...", "-.-.", "-..", ".", "..-.",
+//             "--.", "....", "..", ".---", "-.-", ".-..",
+//             "--", "-.", "---", ".--.", "--.-", ".-.",
+//             "...", "-", "..-", "...-", ".--", "-..-",
+//             "-.--", "--.."
+//         };
+
+//         for (String code : letter.split(" ")) {
+//             for (int j = 0; j < morse.length; j++) {
+//                 if (code.equals(morse[j])) {
+//                     answer.append((char) ('a' + j));
+//                     break;
+//                 }
+//             }
+//         }
+
+//         return answer.toString();
+//     }
+// }
