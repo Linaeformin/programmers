@@ -1,10 +1,12 @@
 class Solution {
     public int solution(int[] dot) {
-        if (dot[0] > 0) {
-            if (dot[1] > 0) return 1;
-            return 4;
+        int x = dot[0];
+        int y = dot[1];
+
+        if (x > 0) {
+            return y > 0 ? 1 : 4;
+        } else {
+            return y > 0 ? 2 : 3;
         }
-        else if (dot[1] > 0) return 2;
-        return 3;
     }
 }
