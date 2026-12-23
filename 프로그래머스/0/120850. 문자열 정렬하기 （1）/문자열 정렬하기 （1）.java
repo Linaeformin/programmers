@@ -6,7 +6,7 @@ class Solution {
 
         ArrayList<Integer> list = new ArrayList<>();
         for (int i = 0; i < my_string.length(); i++){
-            int num = (int) my_string.charAt(i) - '0';
+            int num = my_string.charAt(i) - '0';
             if (num < 10) list.add(num);
         }
         
