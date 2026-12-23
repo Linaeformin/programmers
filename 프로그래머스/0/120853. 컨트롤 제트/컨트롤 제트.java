@@ -5,9 +5,10 @@ class Solution {
         for (int i = 0; i < array.length; i++){
             if (!array[i].equals("Z")){
                 answer += Integer.parseInt(array[i]);
-                continue;
+            } else {
+                answer -= Integer.parseInt(array[i - 1]);  
             }
-            answer -= Integer.parseInt(array[i - 1]);
+            
         }
         return answer;
     }
