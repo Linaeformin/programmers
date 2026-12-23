@@ -1,5 +1,5 @@
 class Solution {
-    public String solution(String my_string) {
-        return my_string.replaceAll("a", "").replaceAll("e", "").replaceAll("i", "").replaceAll("o", "").replaceAll("u", "");
+    public String solution(String myString) {
+        return myString.replaceAll("a|e|i|o|u", "");
     }
 }
