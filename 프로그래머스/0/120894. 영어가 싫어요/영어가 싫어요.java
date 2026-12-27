@@ -1,63 +1,17 @@
 class Solution {
     public long solution(String numbers) {
-        long answer = 0;
-        StringBuilder number = new StringBuilder();
-        number.append(numbers);
         
-        while (true) {
-            String num = number.toString();
-            if (num.startsWith("zero")) {
-                answer *= 10;
-                number.delete(0, 4);
-            }
-            else if (num.startsWith("one")) {
-                answer *= 10;
-                answer += 1;
-                number.delete(0, 3);
-            }
-            else if (num.startsWith("two")) {
-                answer *= 10;
-                answer += 2;
-                number.delete(0, 3);
-            }            
-            else if (num.startsWith("three")) {
-                answer *= 10;
-                answer += 3;
-                number.delete(0, 5);
-            }            
-            else if (num.startsWith("four")) {
-                answer *= 10;
-                answer += 4;
-                number.delete(0, 4);
-            }            
-            else if (num.startsWith("five")) {
-                answer *= 10;
-                answer += 5;
-                number.delete(0, 4);
-            }            
-            else if (num.startsWith("six")) {
-                answer *= 10;
-                answer += 6;
-                number.delete(0, 3);
-            }            
-            else if (num.startsWith("seven")) {
-                answer *= 10;
-                answer += 7;
-                number.delete(0, 5);
-            }            
-            else if (num.startsWith("eight")) {
-                answer *= 10;
-                answer += 8;
-                number.delete(0, 5);
-            }            
-            else if (num.startsWith("nine")) {
-                answer *= 10;
-                answer += 9;
-                number.delete(0, 4);
-            }
-            
-            if (number.length() == 0) break;
-        }
-        return answer;
+        numbers = numbers.replace("zero", "0");
+        numbers = numbers.replace("one", "1");
+        numbers = numbers.replace("two", "2");
+        numbers = numbers.replace("three", "3");
+        numbers = numbers.replace("four", "4");
+        numbers = numbers.replace("five", "5");
+        numbers = numbers.replace("six", "6");
+        numbers = numbers.replace("seven", "7");
+        numbers = numbers.replace("eight", "8");
+        numbers = numbers.replace("nine", "9");
+        
+        return Long.parseLong(numbers);
     }
 }
