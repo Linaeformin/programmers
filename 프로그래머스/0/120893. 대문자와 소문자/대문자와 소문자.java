@@ -1,11 +1,16 @@
 class Solution {
     public String solution(String my_string) {
         StringBuilder answer = new StringBuilder();
-        for (int i = 0; i < my_string.length(); i++){
-            if (Character.isUpperCase(my_string.charAt(i)))
-                answer.append(Character.toLowerCase(my_string.charAt(i)));
-            else answer.append(Character.toUpperCase(my_string.charAt(i)));
+
+        for (int i = 0; i < my_string.length(); i++) {
+            char c = my_string.charAt(i);
+
+            if (Character.isUpperCase(c))
+                answer.append(Character.toLowerCase(c));
+            else
+                answer.append(Character.toUpperCase(c));
         }
+
         return answer.toString();
     }
 }
