@@ -15,3 +15,9 @@ class Solution {
 //         return index == -1 ? -1 : index + 1;
 //     }
 // }
+
+// class Solution {
+//     public int solution(int num, int k) {
+//         return ("-" + num).indexOf(String.valueOf(k));
+//     }
+// }
