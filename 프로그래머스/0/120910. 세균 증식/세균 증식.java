@@ -1,9 +1,19 @@
 class Solution {
     public int solution(int n, int t) {
-        int answer = n;
         for (int i = 1; i <= t; i++){
-            answer *= 2;
+            n *= 2;
         }
-        return answer;
+        return n;
     }
 }
+
+// 비트 연산자
+// class Solution {
+//     public int solution(int n, int t) {
+//         int answer = 0;
+
+//         answer = n << t;
+
+//         return answer;
+//     }
+// }
