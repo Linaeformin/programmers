@@ -9,6 +9,7 @@ class Solution {
                 answer[i] = my_str.substring(i * n, my_str.length());
             else answer[i] = my_str.substring(i * n, i * n + n);
         }
+        
         return answer;
     }
 }
