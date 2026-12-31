@@ -13,3 +13,19 @@ class Solution {
         return answer;
     }
 }
+
+// class Solution {
+//     public String[] solution(String my_str, int n) {
+//         int length = my_str.length();
+//         int size = (length + n - 1) / n;
+//         String[] answer = new String[size];
+
+//         for (int i = 0; i < size; i++) {
+//             answer[i] = my_str.substring(
+//                 i * n, Math.min((i + 1) * n, length)
+//             );
+//         }
+
+//         return answer;
+//     }
+// }
