@@ -15,9 +15,9 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 
 > Lv.0으로 가볍게 워밍업한 뒤 Lv.1에 적응하기
 
-- [ ] 숫자 문자열과 영단어
-- [ ] 가장 가까운 같은 글자
-- [ ] 내적
+- [x] 숫자 문자열과 영단어
+- [x] 가장 가까운 같은 글자
+- [x] 내적
 
 ### DAY 2 | 2027.01.01(금) — 해시
 
