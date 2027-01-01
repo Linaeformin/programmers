@@ -23,9 +23,9 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 
 > HashMap과 HashSet 활용하기
 
-- [ ] 폰켓몬
-- [ ] 완주하지 못한 선수
-- [ ] 추억 점수
+- [x] 폰켓몬
+- [x] 완주하지 못한 선수
+- [x] 추억 점수
 
 ### DAY 3 | 2027.01.02(토) — 정렬
 
