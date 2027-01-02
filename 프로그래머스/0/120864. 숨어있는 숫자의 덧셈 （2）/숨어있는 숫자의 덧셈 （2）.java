@@ -11,10 +11,8 @@ class Solution {
                 answer += num;
                 num = 0;
             }
-            
-            if (i == my_string.length() - 1) answer += num;
         }
 
-        return answer;
+        return answer + num;
     }
 }
