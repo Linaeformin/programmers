@@ -1,4 +1,3 @@
-import java.util.Collections;
 import java.util.TreeSet;
 
 class Solution {
@@ -8,7 +7,7 @@ class Solution {
         
         // 1. TreeSet에 저장
         for (int i = 0; i < numbers.length; i++){
-            for (int j = 0; j < numbers.length; j++){
+            for (int j = i + 1; j < numbers.length; j++){
                 if (i == j) continue;
                 set.add(numbers[i] + numbers[j]);
             }
@@ -23,6 +22,7 @@ class Solution {
             count++;
         }
 
-        return answer;
+        // return answer;
+        return set.stream().sorted().mapToInt(n -> n).toArray();
     }
 }
