@@ -24,5 +24,6 @@ class Solution {
 
         // return answer;
         return set.stream().sorted().mapToInt(n -> n).toArray();
+        // mapToInt(Integer::intValue)와 동일
     }
 }
