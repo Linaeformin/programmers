@@ -31,9 +31,9 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 
 > 정렬 기준 설정 및 Comparator 활용하기
 
-- [ ] K번째수
-- [ ] 문자열 내 마음대로 정렬하기
-- [ ] 두 개 뽑아서 더하기
+- [x] K번째수
+- [x] 문자열 내 마음대로 정렬하기
+- [x] 두 개 뽑아서 더하기
 
 ### DAY 4 | 2027.01.03(일) — 스택과 큐
 
