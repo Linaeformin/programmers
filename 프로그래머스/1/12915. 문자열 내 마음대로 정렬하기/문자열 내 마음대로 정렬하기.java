@@ -1,19 +1,13 @@
 import java.util.Arrays;
-import java.util.Collections;
+import java.util.Comparator;
 
 class Solution {
     public String[] solution(String[] strings, int n) {
         
-        String[] answer = {};
-        
-        Arrays.sort(strings, (a, b) -> {
-            if (a.charAt(n) == b.charAt(n)) {
-                return a.compareTo(b);
-            }
-            return a.charAt(n) - b.charAt(n);
-        });
-        
-        answer = strings;
-        return answer;
+        Arrays.sort(strings, Comparator
+                    .comparing((String s) -> s.charAt(n))
+                    .thenComparing(s -> s));
+
+        return strings;
     }
 }
